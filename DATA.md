@@ -67,7 +67,7 @@ How reliable is it? The Item code is official, so it is a consistent label and w
 
 ## Quality
 - **Missing values:** none in the final file. A filing with no press release exhibit, or with a cleaned text shorter than 200 characters, is dropped before it is saved.
-- **Duplicates:** exact duplicate texts (compared after lowercasing) are removed and the earliest filing is kept. Near-duplicates, such as the same template with different numbers, can still be there.
+- **Duplicates:** exact duplicate texts (compared after lowercasing) are removed and the earliest filing is kept. Near-duplicates, such as the same template with different numbers, can still be there. When the models prepare the data (`filings/features.py`), two more rows are dropped: after the file-name prefix is removed, one text appears twice with two different labels, so neither row can be trusted. The models therefore use **891** of the 893 rows.
 - **Text length:** the text is cut at 4000 characters. The event is normally stated in the headline and first paragraph, so the important part is kept. Very long releases lose their end.
 - **Class balance:** `{'earnings': 383, 'other': 287, 'partnership_contract': 123, 'leadership': 83, 'm_and_a': 17}`. The earnings class is the largest with 383 samples, while the m_and_a class is the smallest with 17 samples. Because the classes are not equal, we will report macro-F1 and compare with an "always the most common label" baseline, not only accuracy.
 - **Things that look odd:**  the `other` class mixes many different topics.
