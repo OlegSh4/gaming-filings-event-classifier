@@ -89,7 +89,7 @@ Confusion matrix on test (rows = true label, columns = predicted):
 
 ## Deployment
 
-The application is a Gradio page (`app.py`) on a public Hugging Face Space, because all the data is public: **[TODO: Space URL]**. An analyst pastes a press release and sees the label with a probability for each of the five classes. Empty text, text shorter than 20 words or longer than 20,000 characters gets a clear message, and a missing or corrupted model gets "The model could not be loaded", never a traceback. Prediction takes about 4 ms per release on a laptop CPU, far below the 5-second limit.
+The application is a Gradio page (`app.py`) on a public Hugging Face Space, because all the data is public: https://huggingface.co/spaces/adityalochan25/gaming-filings-event-classifier (free ZeroGPU hardware, since a free account can no longer host a Gradio Space on CPU). An analyst pastes a press release and sees the label with a probability for each of the five classes. Empty text, text shorter than 20 words or longer than 20,000 characters gets a clear message, and a missing or corrupted model gets "The model could not be loaded", never a traceback. Prediction takes about 4 ms per release on a laptop CPU, far below the 5-second limit.
 
 **How a stranger starts it locally:**
 
