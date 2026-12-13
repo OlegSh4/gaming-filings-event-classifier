@@ -15,6 +15,16 @@ from filings.config import load_env
 from filings.predictor import get_model, model_settings, predict
 from filings.registry import IntegrityError, VersionNotFound
 
+try:  # only on the Space's free ZeroGPU hardware; does nothing elsewhere
+    import spaces
+
+    space_function = spaces.GPU
+except ImportError:
+
+    def space_function(function):
+        return function
+
+
 EXAMPLE = (
     "Acme Gaming Reports Third Quarter 2026 Results. Revenue increased 11% to "
     "$817 million and net income was $64 million, compared with the third "
@@ -23,6 +33,7 @@ EXAMPLE = (
 )
 
 
+@space_function
 def answer(text: str) -> dict:
     """Label probabilities for gr.Label, or a clear message instead of a traceback."""
     try:
