@@ -89,7 +89,7 @@ Confusion matrix on test (rows = true label, columns = predicted):
 
 ## Deployment
 
-The application is a Gradio page (`app.py`) on a public Hugging Face Space, because all the data is public: **[TODO: Space URL]**. An analyst pastes a press release and sees the label with a probability for each of the five classes. Empty text, text shorter than 20 words or longer than 20,000 characters gets a clear message, and a missing or corrupted model gets "The model could not be loaded", never a traceback. Prediction takes about 4 ms per release on a laptop CPU, far below the 5-second limit.
+The application is a Gradio page (`app.py`) on a public Hugging Face Space, because all the data is public: https://huggingface.co/spaces/adityalochan25/gaming-filings-event-classifier (free ZeroGPU hardware, since a free account can no longer host a Gradio Space on CPU). An analyst pastes a press release and sees the label with a probability for each of the five classes. Empty text, text shorter than 20 words or longer than 20,000 characters gets a clear message, and a missing or corrupted model gets "The model could not be loaded", never a traceback. Prediction takes about 4 ms per release on a laptop CPU, far below the 5-second limit.
 
 **How a stranger starts it locally:**
 
@@ -144,4 +144,4 @@ python app.py
 - Laurer et al., zero-shot model `MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33` from the Hugging Face Hub.
 - Gradio and Hugging Face Spaces documentation for the app and its deployment.
 - Géron, *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*, O'Reilly (course textbook).
-- AI assistant: Claude (Anthropic) was used to draft the team plan, and by Gerardo Ahuatzin Galicia to draft the tests in `tests/test_data.py`, `tests/test_split.py` and `tests/test_models.py`, and drafts of SCOPE.md, REPORT.md and README.md. All numbers were checked against the files in `reports/`, and every member can explain the code they submitted. **[TODO: each member adds any other AI use noted in their pull requests.]**
+- AI assistant: Claude (Anthropic) was used to draft the team plan, and by Gerardo Ahuatzin Galicia to draft the tests in `tests/test_data.py`, `tests/test_split.py` and `tests/test_models.py`, and drafts of SCOPE.md, REPORT.md and README.md. Aditya Sharma used Claude to help write and review the app and pipeline code (`registry.py`, `tracking.py`, `card.py`, `predictor.py`, `app.py`, the CI workflow and their tests) and the Space deployment. All numbers were checked against the files in `reports/`, and every member can explain the code they submitted. **[TODO: each member adds any other AI use noted in their pull requests.]**

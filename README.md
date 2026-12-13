@@ -19,7 +19,7 @@ A feasibility prototype for our capstone: it reads a gaming company's SEC 8-K pr
 
 | | Link |
 |---|---|
-| Live app (Hugging Face Space) | [TODO: Space URL] |
+| Live app (Hugging Face Space) | https://huggingface.co/spaces/adityalochan25/gaming-filings-event-classifier |
 | Demonstration video | [TODO: video link] |
 | Technical report | [REPORT.md](REPORT.md) |
 | Scope | [SCOPE.md](SCOPE.md) |
