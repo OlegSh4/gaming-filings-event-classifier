@@ -3,7 +3,7 @@
 Written by the group before building. Nobody signs it off, so we checked it against the constraints in the Final Project handout.
 
 ## Team
-Ana Corsi (`anamatiascorsi`), Oleg Shukhov (`OlegShukhovHumber`), Gerardo Galicia (`TODO`), Aditya Sharma (`adityalochan`). Capstone project: competitive-intelligence platform for a digital lottery and gaming technology company (Winter 2027). Who owned what is listed in the README.
+Ana Corsi (`anamatiascorsi`), Oleg Shukhov (`OlegShukhovHumber`), Gerardo Ahuatzin Galicia (`GerardoAhuatzin741`), Aditya Sharma (`adityalochan`). Capstone project: competitive-intelligence platform for a digital lottery and gaming technology company (Winter 2027). Who owned what is listed in the README.
 
 ## Problem and user
 "Our business teams follow dozens of competitors, and every week they publish contracts, executive changes, acquisitions and results. Today an analyst reads the press releases one by one and sorts them by hand into a spreadsheet, so news is missed or found late." The user is the competitive-intelligence analyst. The output is the event type of each announcement, which the platform will count and summarize per competitor.
